@@ -127,3 +127,11 @@ p{margin:0 0 1em}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 @media (min-width: 900px){.lead.one-line{max-width:none;white-space:nowrap;}}
+
+/* Our Story */
+.story-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.story-photo{width:100%;border-radius:4px}
+.story-text h2{font-size:clamp(2rem,3.6vw,2.8rem);margin-bottom:.6em}
+.story-text p{color:#3b3834}
+.story-close{text-align:center;font-family:'Playfair Display',Georgia,serif;font-size:1.2rem;line-height:1.6;margin-top:1.8em;color:var(--ink)!important}
+@media(max-width:900px){.story-grid{grid-template-columns:1fr;gap:32px}.story-photo{max-width:560px;margin:0 auto}}
