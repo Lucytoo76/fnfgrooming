@@ -167,18 +167,8 @@ p{margin:0 0 1em}
 
 @media(min-width:901px){.why h3{min-height:2.4em}}
 
-/* Why Frankie & Friends: 3 + 2 layout */
-.why-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:48px 40px}
-.why-grid>div{grid-column:span 2;text-align:center;padding:0 12px}
-.why-grid>div:nth-child(4){grid-column:2 / span 2}
-.why-grid>div:nth-child(5){grid-column:4 / span 2}
+/* Why Frankie & Friends: 3 columns */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.why-grid>div{text-align:center;padding:0 12px}
 .why-grid h3{font-size:1.2rem}
-@media(max-width:900px){
- .why-grid{grid-template-columns:repeat(2,1fr);gap:40px 28px}
- .why-grid>div,.why-grid>div:nth-child(4),.why-grid>div:nth-child(5){grid-column:auto}
- .why-grid>div:nth-child(5){grid-column:1 / -1;max-width:420px;margin:0 auto}
-}
-@media(max-width:640px){
- .why-grid{grid-template-columns:1fr;gap:36px}
- .why-grid>div:nth-child(5){grid-column:auto;max-width:none}
-}
+@media(max-width:760px){.why-grid{grid-template-columns:1fr;gap:36px;max-width:460px;margin:0 auto}}
