@@ -183,3 +183,15 @@ p{margin:0 0 1em}
 .story-lead{font-family:'Playfair Display',Georgia,serif;font-size:1.35rem;color:var(--green)!important;text-align:center;margin-bottom:1.4em!important}
 .story-card .story-close{border-top:1px solid var(--line);padding-top:1.6em;margin-top:2em}
 @media(max-width:640px){.story-card{padding:44px 22px 40px}.story-card .story-photo{margin:28px auto 30px}}
+
+/* Package size pricing */
+.pkg-prices{margin:22px 0 0;padding:6px 0 0;border-top:1px solid var(--line)}
+.pkg-prices>div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}
+.pkg-prices>div:last-child{border-bottom:0;padding-bottom:2px}
+.pkg-prices dt{color:#3b3834}
+.pkg-prices dd{margin:0;font-weight:600;color:var(--green);white-space:nowrap}
+.pkg-prices dd.soon{font-weight:500;font-size:.88rem;font-style:italic;color:var(--muted)}
+.pickup-price{display:inline-block;font-family:'Playfair Display',Georgia,serif;font-size:1.3rem;color:var(--green)!important;border:1px solid var(--green);border-radius:999px;padding:6px 22px;margin:.2em auto 1.2em}
+.packages-section .pkg{display:flex;flex-direction:column}
+.pkg-prices{margin-top:auto}
+.pkg ul{margin-bottom:22px}
