@@ -218,3 +218,7 @@ p{margin:0 0 1em}
 @media(min-width:700px) and (max-width:1359px){
  .hero-m-photo{aspect-ratio:auto;height:min(76vw,760px);object-position:center 34%}
 }
+
+/* Keep line endings tidy on phones: no single word left alone on the last line */
+h1,h2,h3,.sub,.lead,.note,.special-note,.hero p,.callout,.story-lead,.story-close,.pickup-price{text-wrap:balance}
+p,li,.size-breeds{text-wrap:pretty}
