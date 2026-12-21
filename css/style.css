@@ -198,19 +198,20 @@ p{margin:0 0 1em}
 
 .pkg-extra{margin:0;color:#3b3834}
 
-/* Home hero: Bernedoodle with pink bow, shown whole beside the headline */
-.hero-split{background-image:linear-gradient(rgba(25,22,20,.55),rgba(25,22,20,.55)),url('../images/hero-bernedoodle-bg.jpg');background-size:cover;background-position:center;min-height:0}
-.hero-split-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;text-align:left;padding-top:56px;padding-bottom:56px}
-.hero-copy h1{margin-left:0;text-align:left;max-width:640px}
-.hero-copy .sub{margin-left:0;text-align:left}
-.hero-copy .btn-row{justify-content:flex-start}
-.hero-photo{width:100%;max-width:420px;justify-self:end;border-radius:6px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+/* Home hero: big full-bleed Bernedoodle with pink bow. Desktop: photo fills the banner, dog on the right, headline on the left.
+   Tablet/phone: the photo runs full width above the headline so her face and bow stay clear. */
+.hero-big{background-image:linear-gradient(90deg,rgba(25,22,20,.62) 0%,rgba(25,22,20,.45) 45%,rgba(25,22,20,.18) 70%,rgba(25,22,20,.12) 100%),url('../images/hero-bernedoodle.jpg');background-size:cover;background-position:center;min-height:min(78vh,660px)}
+.hero-big .hero-left-inner{width:100%;text-align:left}
+.hero-big .hero-left-inner h1{margin-left:0;margin-right:auto;text-align:left;max-width:600px}
+.hero-big .hero-left-inner .sub{margin-left:0;margin-right:auto;text-align:left}
+.hero-big .hero-left-inner .btn-row{justify-content:flex-start}
+.hero-m-photo{display:none}
 .special-note{max-width:760px;margin:36px auto 0}
-@media(max-width:860px){
- .hero-split-inner{grid-template-columns:1fr;gap:28px;text-align:center;padding-top:36px;padding-bottom:40px}
- .hero-photo{order:-1;max-width:300px;justify-self:center}
- .hero-copy h1,.hero-copy .sub{text-align:center;margin-left:auto;margin-right:auto}
- .hero-copy .btn-row{justify-content:center}
-}
-
 @media(max-width:480px){.pickup-price{font-size:1.1rem;padding:6px 16px;white-space:nowrap}}
+@media(max-width:860px){
+ .hero-big{display:block;background-image:none;background-color:#2a2522;min-height:0}
+ .hero-m-photo{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center 18%}
+ .hero-big .hero-left-inner{text-align:center;padding-top:28px;padding-bottom:36px}
+ .hero-big .hero-left-inner h1,.hero-big .hero-left-inner .sub{text-align:center;margin-left:auto;margin-right:auto}
+ .hero-big .hero-left-inner .btn-row{justify-content:center}
+}
