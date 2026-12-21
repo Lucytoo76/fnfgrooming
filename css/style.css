@@ -228,3 +228,8 @@ p,li,.size-breeds{text-wrap:pretty}
 @media(max-width:900px){.m-br{display:inline}}
 /* Home hero subline on phones: keep "A neighborhood shop in Agoura Hills" on one line */
 @media(max-width:389px){.hero-big .hero-left-inner .sub{font-size:1.1rem}}
+
+/* Boutique: on phones, break the selection note between its two sentences, and the address after "Canwood St," */
+.note-br,.addr-br{display:none}
+@media(max-width:439px){.note-br{display:inline}}
+@media(max-width:519px){.addr-br{display:inline}}
