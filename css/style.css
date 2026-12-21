@@ -222,3 +222,9 @@ p{margin:0 0 1em}
 /* Keep line endings tidy on phones: no single word left alone on the last line */
 h1,h2,h3,.sub,.lead,.note,.special-note,.hero p,.callout,.story-lead,.story-close,.pickup-price{text-wrap:balance}
 p,li,.size-breeds{text-wrap:pretty}
+
+/* Grooming: "Senior & Special-Care" on one line, "Grooming" on the next, on phones and narrow two-column cards */
+.m-br{display:none}
+@media(max-width:900px){.m-br{display:inline}}
+/* Home hero subline on phones: keep "A neighborhood shop in Agoura Hills" on one line */
+@media(max-width:389px){.hero-big .hero-left-inner .sub{font-size:1.1rem}}
